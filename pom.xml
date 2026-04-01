@@ -8,7 +8,7 @@
 		<version>3.5.10</version>
 		<relativePath/> <!-- lookup parent from repository -->
 	</parent>
-	<groupId>br.dev.murilo</groupId>
+	<groupId>br.dev.pena</groupId>
 	<artifactId>OSApiApplication</artifactId>
 	<version>0.0.1-SNAPSHOT</version>
 	<name>OSApiApplication</name>
